@@ -89,7 +89,6 @@ Currently, I'm a **Software Engineer Associate – AIML at Infor**, working on e
 ## 🤝 Connect with Me
 
 - LinkedIn: [vasudha-guddeti](https://www.linkedin.com/in/vasudha-guddeti-9477a9269/)
-- Email: [guddvasudha@gmail.com](mailto:guddvasudha@gmail.com)
 - GitHub: [@Guddetivasudha](https://github.com/Guddetivasudha)
 
 ---
